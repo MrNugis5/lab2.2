@@ -1,0 +1,25 @@
+class PersonFactory:
+    """PersonFactory"""
+    def __init__(self):
+        self._next_id = 1
+
+    def create_person(self, name):
+        person = Person(self._next_id, name)
+        self._next_id += 1
+        return person
+
+
+class Person:
+    """Person"""
+    def __init__(self, id, name):
+        self.id = id
+        self.name = name
+
+
+factory = PersonFactory()
+
+p1 = factory.create_person("Anna")
+p2 = factory.create_person("Mark")
+
+print(p1.id, p1.name)
+print(p2.id, p2.name)
