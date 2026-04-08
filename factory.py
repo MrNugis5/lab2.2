@@ -1,7 +1,7 @@
 class PersonFactory:
     """PersonFactory"""
     def __init__(self):
-        self._next_id = 1
+        self._next_id = 0
 
     def create_person(self, name):
         person = Person(self._next_id, name)
